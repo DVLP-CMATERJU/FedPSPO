@@ -149,9 +149,9 @@ $$
 r_t(\theta)=\frac{\pi_\theta(a_t\mid s_t)}{\pi_{\theta_{old}}(a_t\mid s_t)}
 $$
 
-$$
-L^{CLIP}(\theta)=\mathbb{E}_t\Big[\min\big(r_t(\theta)\hat A_t,\ \operatorname{clip}(r_t(\theta),1-\epsilon,1+\epsilon)\hat A_t\big)\Big],\qquad \epsilon=0.2
-$$
+```math
+L^{CLIP}(\theta)=\mathbb{E}_t\Big[\min\big(r_t(\theta)\hat{A}_t,\ \mathrm{clip}(r_t(\theta),1-\epsilon,1+\epsilon)\hat{A}_t\big)\Big],\qquad \epsilon=0.2
+```
 
 $\hat A_t$ is estimated with GAE ($\gamma=0.99$, $\lambda_{GAE}=0.95$).
 
