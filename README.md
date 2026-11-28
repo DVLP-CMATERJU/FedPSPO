@@ -165,9 +165,9 @@ $$
 
 Under $L$-smoothness, bounded gradient variance $\sigma^2$, bounded heterogeneity $\zeta^2$ and bounded actions, with $\eta_{\max}\le 1/(8L\tau_{\max})$ and $\lambda_{\max}\eta_{\max}\le 1/(\tau_{\max}L)$:
 
-$$
-\min_{0\le t<T}\mathbb{E}\lVert\nabla f(W_t)\rVert^2\le\frac{f(W_0)-f^*}{c\,\Delta_{\min}T}+\frac{\Delta_{\max}}{\Delta_{\min}}\,\Phi_{\max}
-$$
+```math
+\min_{0\le t\lt T}\mathbb{E}\lVert\nabla f(W_t)\rVert^2\le\frac{f(W_0)-f^*}{c\,\Delta_{\min}T}+\frac{\Delta_{\max}}{\Delta_{\min}}\,\Phi_{\max}
+```
 
 where $\Delta_{\min}=\lambda_{\min}\eta_{\min}\tau_{\min}$, $\Delta_{\max}=\lambda_{\max}\eta_{\max}\tau_{\max}$, and $\tau_t$ is the number of local SGD steps set by $E_t$. The bound holds for any learned policy.
 
@@ -312,7 +312,8 @@ If you use this code, please cite:
 @inproceedings{FedPSPO2026,
   title     = {FedPSPO: Reinforcement-Driven Hyperparameter Adaptation for Federated Medical Image Classification under Non-IID Data},
   author    = {Hazra, Animesh and Majumdar, Shreyan and Mahmud, Zaid and Das, Nibaran},
-  booktitle = {Proceedings of the International Conference on Recent Challenges in Computational Intelligence and Networks (ICRCICN)},
+  booktitle = {Proceedings of the IEEE International Conference on Research in Computational Intelligence and Communication Networks (ICRCICN)},
+  publisher = {IEEE},
   year      = {2026}
 }
 ```
